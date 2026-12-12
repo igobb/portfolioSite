@@ -31,7 +31,7 @@ test.describe('desktop Skills section', () => {
       ),
     )
     await expect(section.getByRole('link')).toHaveCount(23)
-    await expect(section.getByRole('listitem')).toHaveCount(45)
+    await expect(section.getByRole('listitem')).toHaveCount(46)
     await expect(section.getByRole('link', { name: 'Next.js' })).toHaveCount(0)
     await expect(section.getByText('Next.js', { exact: true })).toBeVisible()
     await expect(

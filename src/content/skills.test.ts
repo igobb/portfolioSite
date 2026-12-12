@@ -120,7 +120,7 @@ describe('getSkillCategories', () => {
         (category) => category.skills,
       )
 
-      expect(skills).toHaveLength(45)
+      expect(skills).toHaveLength(46)
       expect(
         skills.filter((skill) => skill.hasProjects).map((skill) => skill.name),
       ).toEqual([
