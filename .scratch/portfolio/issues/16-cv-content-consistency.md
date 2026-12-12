@@ -36,3 +36,12 @@ Audit 2026-10-11: CV PDFs (dated 2026-09-26) vs `src/constants/profile.ts`, `mes
 | 13  | Skills   | Updated CV: CSS under "UI i stylowanie"                                                                 | CSS under "Języki"                                                                                             | Fixed on the site: CSS moved to the top of "UI i stylowanie" (Supabase, seed, fixtures)                                                                                           |
 
 Matching (no action): name, email, GitHub, LinkedIn, portfolio URL; EventTracker 1.2M+ sessions/day and "a dozen+ features"; Solis "several hundred customers", Mastra, Vercel AI SDK, cost/quality, cache, errors; i18n 6 languages, 5,000+ keys, Lokalise automation, dead-keys script; Sentry and Mixpanel descriptions. The site states no years of experience, education or languages, so nothing there contradicts the CV. New in the updated CVs and consistent with the site: AGENTS.md / CLAUDE.md work, React and TypeScript on Solis, the Next.js 16 course.
+
+Re-check 2026-12-12: the CVs were rewritten (new layout, "Regular Frontend Engineer", experience stated as "since January 2023").
+
+| #   | Area     | CV says                                | Site says                                       | Decision                                                                                        |
+| --- | -------- | -------------------------------------- | ----------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| 14  | Projects | Solis "nearly 200 customers"           | Solis metric and outcome: "Hundreds of" / "Kilkuset" | Fixed on the site: "Nearly 200" / "Blisko 200" (Supabase, seed, fixtures)                    |
+| 15  | Skills   | Jest under "Testy"                     | Jest missing from Skills                        | Fixed on the site: Jest added to "Testy", no Projects linked (Supabase, seed, fixtures)          |
+| 16  | Skills   | HTML and CSS under "Frontend"          | HTML under "Języki", CSS under "UI i stylowanie" | Accept (category differences, as in #5)                                                        |
+| 17  | Profile  | EN CV linked to `portfolio.tgolab.dev/pl` | —                                            | Fixed in the EN CV: link and text now point to `/en`                                            |

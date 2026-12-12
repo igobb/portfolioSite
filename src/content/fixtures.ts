@@ -61,7 +61,7 @@ const SKILL_NAMES_BY_CATEGORY: Record<string, string[]> = {
     'MongoDB',
     'Supabase',
   ],
-  Testy: ['Vitest', 'Testing Library', 'Playwright'],
+  Testy: ['Vitest', 'Testing Library', 'Playwright', 'Jest'],
   'Narzędzia i wdrożenia': [
     'Git',
     'GitHub',
@@ -224,8 +224,8 @@ const projects: ContentTables['projects'] = [
       'Agent AI, który na podstawie danych z EventTrackera sam cyklicznie podsuwa rekomendacje. W czacie odpowiada na pytania o dane i na żywo wskazuje zmiany podnoszące konwersję.',
     summary_en:
       'An AI agent that regularly makes recommendations on its own from EventTracker data. In a chat it answers questions about the data and suggests changes that raise conversion, streamed live.',
-    metrics_pl: [{ value: 'Kilkuset', label: 'aktywnych klientów' }],
-    metrics_en: [{ value: 'Hundreds of', label: 'active customers' }],
+    metrics_pl: [{ value: 'Blisko 200', label: 'aktywnych klientów' }],
+    metrics_en: [{ value: 'Nearly 200', label: 'active customers' }],
     ...NO_PAGE_SECTIONS,
   },
   {
